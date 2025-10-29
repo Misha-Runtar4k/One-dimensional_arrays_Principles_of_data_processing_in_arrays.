@@ -1,0 +1,1 @@
+# One-dimensional_arrays_Principles_of_data_processing_in_arrays.
