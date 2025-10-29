@@ -1,0 +1,15 @@
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.csproj.AssemblyReference.cache
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.GeneratedMSBuildEditorConfig.editorconfig
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.AssemblyInfoInputs.cache
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.AssemblyInfo.cs
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.csproj.CoreCompileInputs.cache
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/bin/Debug/net7.0/lab 8 Ktp Buts Misha
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/bin/Debug/net7.0/lab 8 Ktp Buts Misha.deps.json
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/bin/Debug/net7.0/lab 8 Ktp Buts Misha.runtimeconfig.json
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/bin/Debug/net7.0/lab 8 Ktp Buts Misha.dll
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/bin/Debug/net7.0/lab 8 Ktp Buts Misha.pdb
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.dll
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/refint/lab 8 Ktp Buts Misha.dll
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.pdb
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/lab 8 Ktp Buts Misha.genruntimeconfig.cache
+/Users/misha/Projects/lab 8 Ktp Buts Misha/lab 8 Ktp Buts Misha/obj/Debug/net7.0/ref/lab 8 Ktp Buts Misha.dll
